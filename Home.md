@@ -1,2 +1,3 @@
-# Welcome to the swpp18-team2 wiki!
-# Our service name is MoiSha
+# Welcome to the MoiSha wiki!
+
+## Check on our service's details through 
