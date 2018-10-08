@@ -183,21 +183,21 @@ Acceptance test:<br/>
 
 ## 6. User Interface Requirement
 
-###**1)	 Log in and request a password**
+### **1)	 Log in and request a password**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/login.png)
-###**2)	Sign up**
+### **2)	Sign up**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/signup.png)
-###**3)	Interest selection**
+### **3)	Interest selection**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/interestselect.png)
-###**4)	Exception: wrong log in information**
+### **4)	Exception: wrong log in information**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/wronglogin.png)
-###**5)	Main feed page**
+### **5)	Main feed page**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/%EC%82%AC%EC%A7%84%202018.%2010.%207.%20%EC%98%A4%ED%9B%84%2010%2043%2050.png)
-###**6)	Chatting tool**
+### **6)	Chatting tool**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/%EC%82%AC%EC%A7%84%202018.%2010.%207.%20%EC%98%A4%ED%9B%84%2010%2044%2004.png)
-###**7)	Interest page**
+### **7)	Interest page**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/%EC%82%AC%EC%A7%84%202018.%2010.%207.%20%EC%98%A4%ED%9B%84%2010%2044%2016.png)
-###**8)	Write new article**
+### **8)	Write new article**
  ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/%EC%82%AC%EC%A7%84%202018.%2010.%207.%20%EC%98%A4%ED%9B%84%2010%2044%2024.png)
-###**9)	Interest page members**
+### **9)	Interest page members**
 ![](https://github.com/aspharjw/swpp18-team2/blob/master/images/%EC%82%AC%EC%A7%84%202018.%2010.%207.%20%EC%98%A4%ED%9B%84%2010%2044%2032.png)
