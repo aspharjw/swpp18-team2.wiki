@@ -1,3 +1,5 @@
 # Welcome to the MoiSha wiki!
 
-## Check on our service's details through 
+Check on our service's details through
+
+* [MoiSha Project Requirements and Specification Rev. 1.0](https://github.com/aspharjw/swpp18-team2/wiki/Rev.-1.0-2018-10-08-%E2%80%93-initial-version)
